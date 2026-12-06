@@ -1,6 +1,6 @@
 {
-  "version": "3.1.1",
+  "version": "4.0.0",
   "url": "https://raw.githubusercontent.com/ffemon11boos-beep/Socket_exe/refs/heads/main/kernel.sh",
-  "sha256": "3d2ae97dbd7d983561ed56c816501e5711f90eb263f60effd805224ebe78bf13",
-  "description": "• added hwbp aim silent and aimbot stability\n• Fixed minor memory read issues\n• Better performance on latest update"
+  "sha256": "e1b9def8de1680eb4ba00c0aad8e127530fafef3493051934a02fd7a48256918",
+  "description": "• Improved UI and overall stability\n• Optimized performance for a smoother experience\n• Fixed minor issues\n• Physics Visibility is currently under investigation and may not work properly"
 }
