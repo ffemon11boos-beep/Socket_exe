@@ -1,6 +1,6 @@
 {
-  "version": "4.0.0",
+  "version": "4.0.1",
   "url": "https://raw.githubusercontent.com/ffemon11boos-beep/Socket_exe/refs/heads/main/kernel.sh",
-  "sha256": "e1b9def8de1680eb4ba00c0aad8e127530fafef3493051934a02fd7a48256918",
-  "description": "• Improved UI and overall stability\n• Optimized performance for a smoother experience\n• Fixed minor issues\n• Physics Visibility is currently under investigation and may not work properly"
+  "sha256": "a1d98e9aa6686d8c2abbd667e864e21c8151f0f4342000dad45819010d3c2c81",
+  "description": "Security has been updated and stability has been improved."
 }
