@@ -1,6 +1,6 @@
 {
-  "version": "4.0.1",
+  "version": "4.0.2",
   "url": "https://raw.githubusercontent.com/ffemon11boos-beep/Socket_exe/refs/heads/main/kernel.sh",
-  "sha256": "a1d98e9aa6686d8c2abbd667e864e21c8151f0f4342000dad45819010d3c2c81",
-  "description": "Security has been updated and stability has been improved."
+  "sha256": "db3013d53fb13873b174a4925bdfba5a55b1a7ecfe41840cc243b36b98734e26",
+  "description": "All security checks enabled: trusted SHA-256 verification, startup and per-switch checks, runtime integrity watchdog, tamper detection, anti-debug and injection scans, and release TLS verification."
 }
