@@ -1,6 +1,6 @@
 {
-  "version": "4.0.3",
+  "version": "4.0.4",
   "url": "https://raw.githubusercontent.com/ffemon11boos-beep/Socket_exe/refs/heads/main/kernel.sh",
-  "sha256": "fb8e68f008e50d0472b2077e019a3d50f8eaba788d63d10c8024c838ac61f444",
-  "description": "Fix release TLS verification with an embedded Mozilla CA bundle; require verified server certificates; add CURL diagnostics; all security checks remain enabled."
+  "sha256": "24e2beb06822978369c07ad531bd59e06b79a2506de75353647755bed8d3913f",
+  "description": "Flush login errors immediately; retain all security checks; release payload 4.0.4."
 }
