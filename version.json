@@ -1,6 +1,6 @@
 {
-  "version": "4.0.4",
+  "version": "4.0.5",
   "url": "https://raw.githubusercontent.com/ffemon11boos-beep/Socket_exe/refs/heads/main/kernel.sh",
-  "sha256": "24e2beb06822978369c07ad531bd59e06b79a2506de75353647755bed8d3913f",
-  "description": "Flush login errors immediately; retain all security checks; release payload 4.0.4."
+  "sha256": "c478b8b368862adddc215009efe3cebd0140ee4eeadd05af7274e05070590cb1",
+  "description": "Robust embedded CA provisioning with multiple writable locations and invalid CA replacement; all security checks remain enabled."
 }
