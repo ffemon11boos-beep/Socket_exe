@@ -1,6 +1,6 @@
 {
-  "version": "4.0.5",
+  "version": "4.0.6",
   "url": "https://raw.githubusercontent.com/ffemon11boos-beep/Socket_exe/refs/heads/main/kernel.sh",
-  "sha256": "c478b8b368862adddc215009efe3cebd0140ee4eeadd05af7274e05070590cb1",
-  "description": "Robust embedded CA provisioning with multiple writable locations and invalid CA replacement; all security checks remain enabled."
+  "sha256": "4840b3ec92ea71b8c91a7ce2b350739afadaba5ea6125a0abad99d9cba1af4c6",
+  "description": "Perfect visibility has been implemented."
 }
